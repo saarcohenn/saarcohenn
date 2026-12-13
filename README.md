@@ -1,33 +1,67 @@
-### Hi there 👋
+<h1 align="center">Hi, I'm Saar Cohen 👋</h1>
 
-<!--
-**saarcohenn/saarcohenn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Full-stack software engineer · I build self-hosted, privacy-first open-source apps</b><br>
+  <sub>Israel 🇮🇱 · Unit 8200 alumnus · TypeScript, React and Node.js</sub>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/saohen"><img src="https://img.shields.io/badge/LinkedIn-saohen-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:saar.cohenn@gmail.com"><img src="https://img.shields.io/badge/Email-saar.cohenn%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open%20to-collaboration-2EA44F?style=flat-square" alt="Open to collaboration">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-Hi,
-I am A Software Engineer, experienced in military service at unit 8200 and high-tech industry. 
-Quick to learn new languages, techniques, and methodologies. 
-I am a team player, organized, and passionate about working in a dynamic and challenging environment.
+---
 
+### About me
 
-Here is my [portfolio](https://saarcohenn.github.io/portfolio) 😁.
+I write software that people run themselves: one Docker container, one SQLite file, and your data stays on your own machine. I care about apps that solve a real, everyday problem well, in Hebrew and English, right-to-left included.
 
-- 🔭 I’m currently working on a new project regarding my personal interest which is FOOD 🥑
-- 🌱 My Stack:
-  - HTML, CSS
-  - Vanilla JS , React.JS, Redux, ContextAPI
-  - Next.JS, Node.JS, Python
-  - MongoDB, Firebase, Postgre, MySQL
-- 📫 How to reach me:
-  * In my [LinkedIn Profile](https://www.linkedin.com/in/saohen).
-  * My email Address: [saar.cohenn@gmail.com](saar.cohenn@gmail.com)
+Before open source I served in **Unit 8200** and then worked in the Israeli high-tech industry.
+
+### Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[🪙 Osh.it](https://github.com/saarcohenn/oshit)** | A self-hosted expense tracker for Israeli households. It reads the Excel export from your bank or credit card, smooths out bills that arrive every two months, follows instalments (תשלומים), and shows where you can cut back. Hebrew and English. | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **[🧭 TripPlanner](https://github.com/saarcohenn/tripplanner)** | A self-hosted travel planner that turns the places *you* chose into a realistic day-by-day schedule. It never suggests new places; it tells you what to drop, when to rest and when to wake up early. Bring your own LLM key (Anthropic, OpenAI, Gemini or OpenRouter). | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Leaflet](https://img.shields.io/badge/-Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+
+Both run with a single `docker compose up -d`. Issues, ideas and pull requests are welcome.
+
+### Tech stack
+
+**Languages**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+
+**Backend and data**<br>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+**Tooling and deployment**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### What I'm working on
+
+- 🔭 New features for **Osh.it** and **TripPlanner**
+- 💃 Course-management tools for a dance club in Tel Aviv, built on Supabase and Netlify
+- 🌍 Making multilingual, right-to-left apps (Hebrew, English, Spanish) feel native
+
+---
+
+<p align="center"><sub>Like what I build? ⭐ a repo, or reach out on <a href="https://www.linkedin.com/in/saohen">LinkedIn</a>.</sub></p>
