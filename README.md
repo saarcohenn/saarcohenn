@@ -21,12 +21,31 @@ Before open source I served in **Unit 8200** and then worked in the Israeli high
 
 ### Featured projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[🪙 Osh.it](https://github.com/saarcohenn/oshit)** | A self-hosted expense tracker for Israeli households. It reads the Excel export from your bank or credit card, smooths out bills that arrive every two months, follows instalments (תשלומים), and shows where you can cut back. Hebrew and English. | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| **[🧭 TripPlanner](https://github.com/saarcohenn/tripplanner)** | A self-hosted travel planner that turns the places *you* chose into a realistic day-by-day schedule. It never suggests new places; it tells you what to drop, when to rest and when to wake up early. Bring your own LLM key (Anthropic, OpenAI, Gemini or OpenRouter). | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Leaflet](https://img.shields.io/badge/-Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+#### 🪙 [Osh.it](https://github.com/saarcohenn/oshit)
+<img src="https://img.shields.io/badge/-open%20source-2EA44F?style=flat-square" alt="open source"> <img src="https://img.shields.io/badge/-self--hosted-6E40C9?style=flat-square" alt="self--hosted"> <img src="https://img.shields.io/badge/-Hebrew%20%C2%B7%20English-0969DA?style=flat-square" alt="Hebrew %C2%B7 English">
 
-Both run with a single `docker compose up -d`. Issues, ideas and pull requests are welcome.
+A self-hosted expense tracker for Israeli households. It reads the Excel export from your bank or credit card, smooths out bills that arrive every two months, follows instalments (תשלומים), and shows where you can cut back.
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+
+#### 🧭 [TripPlanner](https://github.com/saarcohenn/tripplanner)
+<img src="https://img.shields.io/badge/-open%20source-2EA44F?style=flat-square" alt="open source"> <img src="https://img.shields.io/badge/-self--hosted-6E40C9?style=flat-square" alt="self--hosted">
+
+A self-hosted travel planner that turns the places *you* chose into a realistic day-by-day schedule. It never suggests new places; it tells you what to drop, when to rest and when to wake up early. Bring your own LLM key (Anthropic, OpenAI, Gemini or OpenRouter).
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+
+#### 💃 Havana Hub
+<img src="https://img.shields.io/badge/-private-6A737D?style=flat-square" alt="private"> <img src="https://img.shields.io/badge/-in%20production-D9480F?style=flat-square" alt="in production"> <img src="https://img.shields.io/badge/-Hebrew%20%C2%B7%20English%20%C2%B7%20Spanish-0969DA?style=flat-square" alt="Hebrew %C2%B7 English %C2%B7 Spanish">
+
+A set of apps that run a Latin dance club in Tel Aviv. They share one theme, so a new app can plug in as a module and look like part of the same product.
+
+- **Havana Desk:** course management for the club's instructors, from first enquiry to sign-up, payment and attendance.
+- **Havana Latin Events:** birthday circles, small shows, and a record of the days the club is closed.
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify">
+
+<sub>Osh.it and TripPlanner each run with a single <code>docker compose up -d</code>; issues, ideas and pull requests are welcome. Havana Hub is private and used every day by the club's team.</sub>
 
 ### Tech stack
 
@@ -59,11 +78,7 @@ Both run with a single `docker compose up -d`. Issues, ideas and pull requests a
 ### What I'm working on
 
 - 🔭 New features for **Osh.it** and **TripPlanner**
-- 💃 **Havana Hub**: a set of apps that run a Latin dance club in Tel Aviv. They share one theme, so a new app can plug in as a module and look like part of the same product.
-  - **Havana Desk:** course management for the club's instructors, from first enquiry to sign-up, payment and attendance.
-  - **Havana Latin Events:** birthday circles, small shows, and a record of the days the club is closed.
-
-  <sub>Private, in daily use by the club's team. Built with React, TypeScript, Supabase and Netlify, in Hebrew, English and Spanish.</sub>
+- 💃 New tools for **Havana Hub**, the club's apps, each one a module that shares the same theme
 - 🌍 Making multilingual, right-to-left apps (Hebrew, English, Spanish) feel native
 
 ---
