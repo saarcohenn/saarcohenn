@@ -59,7 +59,11 @@ Both run with a single `docker compose up -d`. Issues, ideas and pull requests a
 ### What I'm working on
 
 - 🔭 New features for **Osh.it** and **TripPlanner**
-- 💃 Course-management tools for a dance club in Tel Aviv, built on Supabase and Netlify
+- 💃 **Havana Hub**: a set of apps that run a Latin dance club in Tel Aviv. They share one theme, so a new app can plug in as a module and look like part of the same product.
+  - **Havana Desk:** course management for the club's instructors, from first enquiry to sign-up, payment and attendance.
+  - **Havana Latin Events:** birthday circles, small shows, and a record of the days the club is closed.
+
+  <sub>Private, in daily use by the club's team. Built with React, TypeScript, Supabase and Netlify, in Hebrew, English and Spanish.</sub>
 - 🌍 Making multilingual, right-to-left apps (Hebrew, English, Spanish) feel native
 
 ---
