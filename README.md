@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://saarcohen.dev"><img src="https://img.shields.io/badge/Website-saarcohen.dev-FF5A36?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: saarcohen.dev"></a>
   <a href="https://saarcohen.dev/Saar_Cohen_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111111?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume (PDF)"></a>
-  <a href="https://www.linkedin.com/in/saohen"><img src="https://img.shields.io/badge/LinkedIn-saohen-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/saarcohenn/"><img src="https://img.shields.io/badge/LinkedIn-saarcohenn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:saar.cohenn@gmail.com"><img src="https://img.shields.io/badge/Email-saar.cohenn%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -75,4 +75,4 @@ The apps that run a Latin dance club in Tel Aviv, used by its team every day. **
 
 ---
 
-<p align="center"><sub>More at <a href="https://saarcohen.dev">saarcohen.dev</a>, or say hi on <a href="https://www.linkedin.com/in/saohen">LinkedIn</a>.</sub></p>
+<p align="center"><sub>More at <a href="https://saarcohen.dev">saarcohen.dev</a>, or say hi on <a href="https://www.linkedin.com/in/saarcohenn/">LinkedIn</a>.</sub></p>
