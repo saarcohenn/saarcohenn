@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Saar Cohen 👋</h1>
 
 <p align="center">
-  <b>Senior backend & infrastructure engineer · Python, AWS and LLMs</b><br>
+  <b>Full Stack AI Engineer · TypeScript, React, Python, AWS and LLM systems</b><br>
   <sub>Tel Aviv 🇮🇱 · Yedioth Tech (Ynet, Calcalist) · Unit 8200 alumnus</sub>
 </p>
 
@@ -18,13 +18,20 @@
 
 ### About me
 
-Most of my work is the unglamorous part of the web: caching, queues, schema migrations and deployment pipelines. More and more of it is LLMs too, wired into the tools editors use every day.
+I build AI products end to end: the interface people touch, the agents and tools behind it, and the caching, queues and pipelines that keep it all running.
 
-Since 2021 I've worked on the backend and infrastructure behind **Ynet** and **Calcalist** at Yedioth Tech, senior since 2024. Before that I spent two years at **Marvell** automating chip validation, and before that I led an IT and networking team in **Unit 8200**.
+Since 2021 I've worked on the platform behind **Ynet** and **Calcalist** at Yedioth Tech, senior since 2024. There I built the newsroom's GenAI platform and a set of internal MCP servers and agent workflows for engineers. Before that I spent two years at **Marvell** automating chip validation, and before that I led an IT and networking team in **Unit 8200**.
 
 On the side I build small apps people run on their own machines, made for Hebrew and English.
 
 ### Side projects
+
+#### 🏋️ [CoTrainer](https://github.com/saarcohenn/cotrainer)
+<img src="https://img.shields.io/badge/-open%20source-2EA44F?style=flat-square" alt="open source"> <img src="https://img.shields.io/badge/-self--hosted-6E40C9?style=flat-square" alt="self-hosted"> <img src="https://img.shields.io/badge/-MCP%20server-111111?style=flat-square" alt="MCP server">
+
+A fitness and nutrition log for the phone, in Hebrew and English, with its own MCP server. Connect the agent you already use: it can propose a meal, a class or a schedule change, and nothing counts until you approve it.
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 
 #### 🧭 [TripPlanner](https://github.com/saarcohenn/tripplanner)
 <img src="https://img.shields.io/badge/-open%20source-2EA44F?style=flat-square" alt="open source"> <img src="https://img.shields.io/badge/-self--hosted-6E40C9?style=flat-square" alt="self-hosted"> <img src="https://img.shields.io/badge/-LLM-111111?style=flat-square" alt="LLM">
@@ -36,7 +43,7 @@ A travel planner that turns the places *you* chose into a realistic day-by-day s
 #### 🪙 [Osh.it](https://github.com/saarcohenn/oshit)
 <img src="https://img.shields.io/badge/-open%20source-2EA44F?style=flat-square" alt="open source"> <img src="https://img.shields.io/badge/-self--hosted-6E40C9?style=flat-square" alt="self-hosted"> <img src="https://img.shields.io/badge/-Hebrew%20%C2%B7%20English-0969DA?style=flat-square" alt="Hebrew · English">
 
-An expense tracker built for how money actually moves in Israel. Feed it your bank's Excel export and it smooths out bi-monthly bills, follows instalments (תשלומים), and shows where you can cut back.
+An expense tracker built for how money actually moves in Israel. Feed it your bank's Excel export and it smooths out bi-monthly bills, follows instalments (תשלומים), and shows where you can cut back. Its Claude agents report on your spending and can't change your data.
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 
@@ -47,7 +54,7 @@ The apps that run a Latin dance club in Tel Aviv, used by its team every day. **
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify">
 
-<sub>TripPlanner and Osh.it each run with a single <code>docker compose up -d</code>; issues and pull requests are welcome.</sub>
+<sub>CoTrainer, TripPlanner and Osh.it each run with a single <code>docker compose up -d</code>; issues and pull requests are welcome.</sub>
 
 ### Tech stack
 
@@ -68,7 +75,8 @@ The apps that run a Latin dance club in Tel Aviv, used by its team every day. **
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 **AI and frontend**<br>
-![LLM integration](https://img.shields.io/badge/LLM%20integration-111111?style=for-the-badge&logo=anthropic&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM%20APIs-111111?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP servers](https://img.shields.io/badge/MCP%20servers-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
