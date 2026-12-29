@@ -20,7 +20,7 @@
 
 I build AI products end to end: the interface people touch, the agents and tools behind it, and the caching, queues and pipelines that keep it all running.
 
-Since 2021 I've worked on the platform behind **Ynet** and **Calcalist** at Yedioth Tech, senior since 2024. There I built the newsroom's GenAI platform and a set of internal MCP servers and agent workflows for engineers. Before that I spent two years at **Marvell** automating chip validation, and before that I led an IT and networking team in **Unit 8200**.
+Since 2021 I've worked on the platform behind **Ynet** and **Calcalist** at Yedioth Tech, senior since 2024. There I built the newsroom's GenAI platform, and I build the MCP servers that connect AI agents to our internal tools. Before that I spent two years at **Marvell** automating chip validation, and before that I served in **Unit 8200**, where I later became a commander and team lead in the reserves.
 
 On the side I build small apps people run on their own machines, made for Hebrew and English.
 
